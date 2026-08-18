@@ -9,8 +9,8 @@ on:
             - main
             - release-*
     workflow_dispatch:
-    schedule:
-        - cron: '0 9 * * *' 
+    # schedule:
+    #     - cron: '0 9 * * *' 
 env:
     NODE_Version: 24
 
